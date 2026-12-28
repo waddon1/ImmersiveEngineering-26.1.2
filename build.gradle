@@ -18,6 +18,12 @@ archivesBaseName = 'ImmersiveEngineering'
 version = "${version_minecraft}-${buildVersionString()}"
 group = 'blusunrize.immersiveengineering'
 
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(25)
+    }
+}
+
 processResources {
     duplicatesStrategy = DuplicatesStrategy.FAIL
     exclude ".cache"

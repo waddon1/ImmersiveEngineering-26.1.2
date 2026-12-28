@@ -24,7 +24,7 @@ This branch is the in-progress NeoForge port of Immersive Engineering. It retain
 
 The version/toolchain changes do not make the mod compatible by themselves. The 1.21.1 implementation still needs API migration and runtime validation, including:
 
-1. Resolve and update optional integration dependencies (JEI, CC:Tweaked, Jade, The One Probe, Curios, OpenComputers, and other integrations) to versions compatible with 26.1.2.
+1. Finish optional integration dependency migration. JEI now points at 26.1.2 API artifacts; compile/runtime compatibility still needs verification. CC:Tweaked, Jade, The One Probe, Curios, OpenComputers, and other integrations still need compatible API coordinates and source updates.
 2. Migrate core registration, lifecycle events, networking, registries, data components, recipes, and saved-data APIs.
 3. Port client rendering, model loading, GUI, particles, sound, and input code.
 4. Rework each accessor/coremod mixin against the 26.1.2 class layout and method signatures.

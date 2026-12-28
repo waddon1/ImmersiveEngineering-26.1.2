@@ -32,7 +32,7 @@ side="BOTH"
 [[dependencies.immersiveengineering]]
 modId="jei"
 type="optional"
-versionRange="[${jei_version},)"
+versionRange="[29,)"
 ordering="NONE"
 side="BOTH"
 
